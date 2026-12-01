@@ -30,7 +30,7 @@ services:
 
   # ── PostgreSQL (analytical storage) ───────────────────────────────────
   postgres:
-    image: postgres:16
+    image: postgres:19
     container_name: postgres
     env_file: .env
     environment:
